@@ -3,24 +3,20 @@ using namespace std;
 
 void combinazioni_vincenti(string tris[][3], char personaggio)
 {
+    // tris colonna in mezzo
     if (tris[0][1] == tris[1][1] && tris[0][1] == tris[2][1])
     {
         cout << "Il giocatore " << personaggio << " ha vinto!" << endl;
     }
-    // ^
-    // | tris colonna in mezzo
     else if (tris[0][0] == tris[1][0] && tris[0][0] == tris[2][0])
-    {
+    { // tris prima colonna
         cout << "Il giocatore " << personaggio << " ha vinto!" << endl;
     }
-    // ^
-    // | tris prima colonna
     else if (tris[0][2] == tris[1][2] && tris[0][2] == tris[2][2])
     {
+    // tris terza colonna
         cout << "Il giocatore " << personaggio << " ha vinto!" << endl;
     }
-    // ^
-    // | tris terza colonna
     else if (tris[0][0] == tris[0][1] && tris[0][0] == tris[0][2])
     {
         cout << "Il giocatore " << personaggio << " ha vinto!" << endl;
@@ -100,7 +96,7 @@ int main()
         cin >> personaggio;
         if (personaggio != 'X' && personaggio != 'O' && personaggio != 'x' && personaggio != 'o')
         {
-            cout << "Personaggio non valido...\nRiprova!\n";
+            cout << "personaggio non valido...\nRiprova!\n";
         }
         else
         {
